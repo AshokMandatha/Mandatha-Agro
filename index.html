@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="te">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#174b35"><meta name="description" content="మాంధాత Agro - వ్యవసాయ యంత్రాల అద్దె సేవలు">
+  <title>మాంధాత Agro | వ్యవసాయ సేవలు</title>
+  <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/icon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">మా</span><span><b>మాంధాత Agro</b><small>వ్యవసాయ సేవలు మీ గ్రామంలో</small></span></a>
+  <nav><a href="#machines" data-te="యంత్రాలు" data-en="Machines">యంత్రాలు</a><a href="#how" data-te="ఎలా పనిచేస్తుంది" data-en="How it works">ఎలా పనిచేస్తుంది</a><a href="#contact" data-te="సహాయం" data-en="Help">సహాయం</a></nav>
+  <div class="head-actions"><button id="langBtn" class="lang">English</button><button id="adminOpen" class="admin-link">Admin</button></div>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-copy"><span class="eyebrow">🌱 రైతు సేవ • నమ్మకమైన బుకింగ్</span><h1 data-te="మీ పొలానికి సరైన యంత్రం… ఒక్క క్లిక్‌తో!" data-en="The right machine for your field — just one tap!">మీ పొలానికి సరైన యంత్రం… ఒక్క క్లిక్‌తో!</h1>
+  <p data-te="ట్రాక్టర్ నుంచి హార్వెస్టర్ వరకు. యంత్రాన్ని ఎంచుకోండి, తేదీ పెట్టండి, బుకింగ్ చేయండి." data-en="From tractors to harvesters. Choose a machine, pick a date and book.">ట్రాక్టర్ నుంచి హార్వెస్టర్ వరకు. యంత్రాన్ని ఎంచుకోండి, తేదీ పెట్టండి, బుకింగ్ చేయండి.</p>
+  <a class="primary-btn" href="#machines" data-te="యంత్రాలు చూడండి →" data-en="Explore machines →">యంత్రాలు చూడండి →</a>
+  <div class="trust-row"><span>✓ OTP ధృవీకరణ</span><span>✓ 30% అడ్వాన్స్</span><span>✓ బిల్లు అందుబాటులో</span></div></div>
+  <div class="hero-art"><div class="sun"></div><div class="field f1"></div><div class="field f2"></div><div class="tractor">🚜</div><div class="hero-tag"><b>30%</b><small>Advance booking</small></div></div>
+</section>
+<section class="quick-stats"><div><b>సులభమైన బుకింగ్</b><small>మొబైల్ నుంచే</small></div><div><b>స్పష్టమైన ధరలు</b><small>ముందుగానే అంచనా</small></div><div><b>సురక్షిత చెల్లింపు</b><small>UPI / Cash balance</small></div></section>
+<section id="machines" class="section"><div class="section-head"><div><span class="eyebrow">OUR EQUIPMENT</span><h2 data-te="మీకు కావాల్సిన యంత్రాన్ని ఎంచుకోండి" data-en="Choose the machine you need">మీకు కావాల్సిన యంత్రాన్ని ఎంచుకోండి</h2></div><span class="muted" id="machineCount">యంత్రాలు</span></div>
+<div class="filters"><input id="search" placeholder="యంత్రం పేరు వెతకండి / Search machines"><select id="category"><option value="all">అన్ని రకాలు</option><option>Tractor</option><option>Harvesting</option><option>Land preparation</option><option>Spraying</option></select></div>
+<div id="machineGrid" class="machine-grid"></div></section>
+<section id="how" class="section how"><span class="eyebrow">3 SIMPLE STEPS</span><h2>బుకింగ్ ఇలా చేయండి</h2><div class="steps"><article><i>01</i><h3>యంత్రం ఎంచుకోండి</h3><p>మీ పనికి సరిపోయే యంత్రం, ధర చూడండి.</p></article><article><i>02</i><h3>30% అడ్వాన్స్ చెల్లించండి</h3><p>UPI లేదా ఇతర ఆన్‌లైన్ మార్గంలో బుకింగ్ నిర్ధారించండి.</p></article><article><i>03</i><h3>పని పూర్తిచేసి బిల్లు పొందండి</h3><p>మిగిలిన మొత్తాన్ని ఆన్‌లైన్ లేదా నగదుగా చెల్లించండి.</p></article></div></section>
+<section id="contact" class="contact"><div><h2>మాంధాత Agro</h2><p>బుకింగ్ సహాయం కోసం యాప్ యజమానిని సంప్రదించండి.</p></div><p>📞 <span id="supportPhone">మీ సపోర్ట్ నంబర్ జోడించండి</span></p></section>
+</main>
+<footer>© 2026 మాంధాత Agro · <a href="#terms">నిబంధనలు & గోప్యత</a><p class="disclaimer">ధరలు మరియు లభ్యత యజమాని నిర్ధారణకు లోబడి ఉంటాయి. చూపిన మొత్తం అంచనా మాత్రమే.</p></footer>
+
+<div class="modal-backdrop" id="bookingModal"><div class="modal"><button class="close" data-close="bookingModal">×</button><span class="eyebrow">BOOK MACHINE</span><h2 id="bookTitle">బుకింగ్ వివరాలు</h2>
+<form id="bookingForm"><input type="hidden" id="machineId"><label>రైతు పేరు<input id="farmerName" required placeholder="మీ పేరు"></label><label>మొబైల్ నంబర్<input id="farmerPhone" required inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" placeholder="10 అంకెల నంబర్"></label><label>గ్రామం / మండలం<input id="village" required placeholder="గ్రామం పేరు"></label><div class="two"><label>పని తేదీ<input id="workDate" required type="date"></label><label>పరిమాణం (ఎకరాలు/గంటలు)<input id="quantity" type="number" min="1" step="1" value="1" required></label></div><label>పని వివరాలు<textarea id="notes" rows="2" placeholder="అవసరమైతే వివరాలు"></textarea></label><div class="price-box"><div><span>అంచనా మొత్తం</span><b id="estimate">₹0</b></div><div><span>ఇప్పుడే చెల్లించాల్సిన 30%</span><b class="green" id="advance">₹0</b></div><div><span>తర్వాత చెల్లించాల్సిన 70%</span><b id="balance">₹0</b></div></div><p class="small-note">బుకింగ్ నిర్ధారణకు 30% అడ్వాన్స్ తప్పనిసరి. తుది ధర యజమాని నిర్ధారిస్తారు.</p><button class="primary-btn full" type="submit">బుకింగ్ కొనసాగించండి →</button></form></div></div>
+<div class="modal-backdrop" id="adminModal"><div class="modal"><button class="close" data-close="adminModal">×</button><span class="eyebrow">OWNER ACCESS</span><h2>Admin Login</h2><form id="adminForm"><label>Email<input type="email" id="adminEmail" required></label><label>Password<input type="password" id="adminPassword" required></label><button class="primary-btn full">Login</button></form><div id="adminPanel" hidden><div class="admin-summary" id="adminSummary"></div><div id="adminBookings"></div><button id="logout" class="secondary-btn">Logout</button></div><p class="small-note">Owner account Supabase Authలో ముందుగా సృష్టించి allowlist చేయాలి.</p></div></div>
+<div class="toast" id="toast"></div>
+<script type="module" src="app.js"></script>
+</body></html>
